@@ -64,7 +64,7 @@ company.
 ### Deployment Dependencies
 
 - Upstream project: [aquasecurity/trivy](https://github.com/aquasecurity/trivy) (Apache-2.0), image
-  `ghcr.io/aquasecurity/trivy:0.76.2`.
+  `ghcr.io/aquasecurity/trivy:0.77.0`.
 - Upstream documentation:
   [client/server mode](https://github.com/aquasecurity/trivy/blob/main/docs/guide/references/modes/client-server.md).
 - Template source:
